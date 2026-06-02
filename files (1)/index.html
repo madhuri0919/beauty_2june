@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Madhuri Beauty Parlour – Enhance Your Natural Beauty</title>
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="brand-icon"><i class="fas fa-spa"></i></span>
+        <span class="brand-text">Madhuri<span class="brand-accent"> Beauty</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"><i class="fas fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-2">
+            <a class="nav-link btn-nav" href="#appointment">Book Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="container hero-content text-center">
+      <p class="hero-tagline" data-aos="fade-down" data-aos-delay="100">✦ Premium Beauty Experience ✦</p>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+        Enhance Your<br/><em>Natural Beauty</em>
+      </h1>
+      <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="350">
+        Professional beauty services crafted with luxury ingredients &amp; artistic expertise.<br/>
+        Your glow is our masterpiece.
+      </p>
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="500">
+        <a href="#appointment" class="btn btn-primary-custom">
+          <i class="fas fa-calendar-heart me-2"></i>Book Appointment
+        </a>
+        <a href="#about" class="btn btn-outline-custom">
+          <i class="fas fa-arrow-down me-2"></i>Discover More
+        </a>
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="650">
+        <div class="stat-item">
+          <span class="stat-num">12+</span>
+          <span class="stat-lbl">Years of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">5K+</span>
+          <span class="stat-lbl">Happy Clients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">30+</span>
+          <span class="stat-lbl">Expert Services</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-cue">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-img-wrap">
+            <div class="about-img-card about-img-main">
+              <img src="https://images.unsplash.com/photo-1560066984-138daaa8ae72?w=600&q=80" alt="Salon Interior" loading="lazy"/>
+            </div>
+            <div class="about-img-card about-img-float">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=300&q=80" alt="Beautician at work" loading="lazy"/>
+            </div>
+            <div class="about-badge">
+              <span class="badge-num">12</span>
+              <span class="badge-lbl">Years<br/>of Trust</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+          <p class="section-label">About Us</p>
+          <h2 class="section-title">Where Beauty<br/><em>Meets Artistry</em></h2>
+          <p class="about-desc">
+            Madhuri Beauty Parlour has been the crown jewel of beauty services since 2012. Nestled in the heart of the city, we blend traditional Indian beauty rituals with contemporary techniques to create timeless transformations.
+          </p>
+          <p class="about-desc">
+            Our team of certified beauticians undergoes continuous training to stay ahead of the latest trends, ensuring every client walks out feeling like royalty.
+          </p>
+          <div class="about-features row g-3 mt-2">
+            <div class="col-sm-6">
+              <div class="feature-pill">
+                <i class="fas fa-leaf"></i>
+                <span>100% Natural Products</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-pill">
+                <i class="fas fa-award"></i>
+                <span>Certified Beauticians</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-pill">
+                <i class="fas fa-shield-heart"></i>
+                <span>Hygienic &amp; Safe</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="feature-pill">
+                <i class="fas fa-clock"></i>
+                <span>Flexible Timings</span>
+              </div>
+            </div>
+          </div>
+          <a href="#appointment" class="btn btn-primary-custom mt-4">
+            Book a Session <i class="fas fa-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVICES ═══════════ -->
+  <section id="services" class="section-pad bg-blush">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">What We Offer</p>
+        <h2 class="section-title">Our <em>Signature Services</em></h2>
+        <p class="section-sub">Indulge in our expertly crafted beauty treatments designed to bring out your best self.</p>
+      </div>
+      <div class="row g-4">
+
+        <!-- Service cards -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#e91e8c"><i class="fas fa-ring"></i></div>
+            <h5>Bridal Makeup</h5>
+            <p>Flawless, long-lasting bridal looks tailored to your skin tone and wedding theme.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#9c27b0"><i class="fas fa-scissors"></i></div>
+            <h5>Hair Styling</h5>
+            <p>From trendy cuts to elegant updos — our stylists sculpt hair like no one else.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#f06292"><i class="fas fa-spa"></i></div>
+            <h5>Facial Treatment</h5>
+            <p>Deep cleansing, brightening & anti-aging facials using premium skincare products.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#c2185b"><i class="fas fa-hand-sparkles"></i></div>
+            <h5>Manicure &amp; Pedicure</h5>
+            <p>Luxury nail care with gel, acrylics, and nail art to keep your hands camera-ready.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#7b1fa2"><i class="fas fa-palette"></i></div>
+            <h5>Hair Coloring</h5>
+            <p>Global color, highlights, ombre & balayage using ammonia-free, nourishing dyes.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#e91e8c"><i class="fas fa-star"></i></div>
+            <h5>Skin Care</h5>
+            <p>Personalized skincare regimens addressing acne, pigmentation & dullness.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#f06292"><i class="fas fa-feather-alt"></i></div>
+            <h5>Waxing</h5>
+            <p>Smooth, gentle waxing for all skin types using pure honey & herbal wax formulas.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+          <div class="service-card">
+            <div class="svc-icon-wrap" style="--clr:#9c27b0"><i class="fas fa-hands"></i></div>
+            <h5>Mehendi Design</h5>
+            <p>Intricate bridal &amp; festive mehendi by skilled artists using fresh natural henna.</p>
+            <a href="#appointment" class="svc-link">Book Now <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PRICING ═══════════ -->
+  <section id="pricing" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Transparent Rates</p>
+        <h2 class="section-title">Beauty <em>Packages</em></h2>
+        <p class="section-sub">Choose the package that pampers you best — with zero hidden charges.</p>
+      </div>
+      <div class="row g-4 justify-content-center">
+
+        <!-- Basic -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <p class="pricing-tier">Essential</p>
+              <div class="pricing-price"><sup>₹</sup>999<sub>/session</sub></div>
+              <p class="pricing-desc">Perfect for everyday glam</p>
+            </div>
+            <ul class="pricing-list">
+              <li><i class="fas fa-check"></i>Basic Facial</li>
+              <li><i class="fas fa-check"></i>Eyebrow Threading</li>
+              <li><i class="fas fa-check"></i>Upper Lip Threading</li>
+              <li><i class="fas fa-check"></i>Basic Manicure</li>
+              <li><i class="fas fa-check"></i>Foot Massage</li>
+              <li class="disabled"><i class="fas fa-times"></i>Hair Coloring</li>
+              <li class="disabled"><i class="fas fa-times"></i>Bridal Package</li>
+            </ul>
+            <a href="#appointment" class="btn btn-outline-custom w-100">Get Started</a>
+          </div>
+        </div>
+
+        <!-- Popular -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
+          <div class="pricing-card pricing-popular">
+            <div class="popular-badge">✦ Most Popular</div>
+            <div class="pricing-header">
+              <p class="pricing-tier">Glamour</p>
+              <div class="pricing-price"><sup>₹</sup>2,499<sub>/session</sub></div>
+              <p class="pricing-desc">Our crowd-favourite package</p>
+            </div>
+            <ul class="pricing-list">
+              <li><i class="fas fa-check"></i>Premium Facial + Mask</li>
+              <li><i class="fas fa-check"></i>Hair Styling / Cut</li>
+              <li><i class="fas fa-check"></i>Full Arm Waxing</li>
+              <li><i class="fas fa-check"></i>Gel Manicure &amp; Pedicure</li>
+              <li><i class="fas fa-check"></i>Eyebrows &amp; Lip Shaping</li>
+              <li><i class="fas fa-check"></i>Hair Spa Treatment</li>
+              <li class="disabled"><i class="fas fa-times"></i>Bridal Package</li>
+            </ul>
+            <a href="#appointment" class="btn btn-primary-custom w-100">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Bridal -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <p class="pricing-tier">Bridal Royale</p>
+              <div class="pricing-price"><sup>₹</sup>9,999<sub>/event</sub></div>
+              <p class="pricing-desc">For your most special day</p>
+            </div>
+            <ul class="pricing-list">
+              <li><i class="fas fa-check"></i>HD Bridal Makeup</li>
+              <li><i class="fas fa-check"></i>Saree / Lehenga Draping</li>
+              <li><i class="fas fa-check"></i>Bridal Mehendi</li>
+              <li><i class="fas fa-check"></i>Pre-Bridal Skin Treatment</li>
+              <li><i class="fas fa-check"></i>Hair Styling &amp; Extensions</li>
+              <li><i class="fas fa-check"></i>Full Body Waxing</li>
+              <li><i class="fas fa-check"></i>Nail Art + Gel Polish</li>
+            </ul>
+            <a href="#appointment" class="btn btn-outline-custom w-100">Enquire Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ GALLERY ═══════════ -->
+  <section id="gallery" class="section-pad bg-blush">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Our Portfolio</p>
+        <h2 class="section-title">Beauty <em>Gallery</em></h2>
+        <p class="section-sub">A glimpse into our world of transformations.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="gallery-filters text-center mb-4" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="bridal">Bridal</button>
+        <button class="filter-btn" data-filter="hair">Hair</button>
+        <button class="filter-btn" data-filter="skin">Skin</button>
+        <button class="filter-btn" data-filter="nails">Nails</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-cat="bridal" data-aos="zoom-in" data-aos-delay="0">
+          <img src="https://images.unsplash.com/photo-1609357605129-26f69add5d6e?w=500&q=80" alt="Bridal Makeup"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Bridal Look</span></div>
+        </div>
+        <div class="gallery-item" data-cat="hair" data-aos="zoom-in" data-aos-delay="60">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=80" alt="Hair Styling"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Hair Styling</span></div>
+        </div>
+        <div class="gallery-item" data-cat="skin" data-aos="zoom-in" data-aos-delay="120">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=500&q=80" alt="Facial"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Facial Treatment</span></div>
+        </div>
+        <div class="gallery-item" data-cat="nails" data-aos="zoom-in" data-aos-delay="180">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500&q=80" alt="Nail Art"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Nail Art</span></div>
+        </div>
+        <div class="gallery-item" data-cat="bridal" data-aos="zoom-in" data-aos-delay="240">
+          <img src="https://images.unsplash.com/photo-1596704017254-9b5e2a025acf?w=500&q=80" alt="Mehendi"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Mehendi Design</span></div>
+        </div>
+        <div class="gallery-item" data-cat="hair" data-aos="zoom-in" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=80" alt="Hair Color"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Hair Coloring</span></div>
+        </div>
+        <div class="gallery-item" data-cat="skin" data-aos="zoom-in" data-aos-delay="360">
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=500&q=80" alt="Skin Care"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Skin Care</span></div>
+        </div>
+        <div class="gallery-item" data-cat="nails" data-aos="zoom-in" data-aos-delay="420">
+          <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=500&q=80" alt="Pedicure"/>
+          <div class="gallery-overlay"><i class="fas fa-expand-alt"></i><span>Pedicure</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <button class="lb-close" id="lbClose"><i class="fas fa-times"></i></button>
+    <button class="lb-prev" id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+    <button class="lb-next" id="lbNext"><i class="fas fa-chevron-right"></i></button>
+    <div class="lb-content">
+      <img src="" alt="" id="lbImage"/>
+      <p id="lbCaption"></p>
+    </div>
+  </div>
+
+  <!-- ═══════════ REVIEWS ═══════════ -->
+  <section id="reviews" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Client Love</p>
+        <h2 class="section-title">What They <em>Say About Us</em></h2>
+      </div>
+      <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up" data-aos-delay="100">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"I got my bridal makeup done here and I literally cried tears of joy when I saw myself in the mirror. Madhuri ji and her team are absolute magicians. Every detail was perfect — from my eyes to the final hair pin."</p>
+              <div class="reviewer">
+                <img src="https://i.pravatar.cc/60?img=47" alt="Priya S."/>
+                <div>
+                  <strong>Priya Sharma</strong>
+                  <span>Bride, Delhi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Been coming here for 3 years now. The staff remembers my preferences every single visit. The facial treatments have completely transformed my skin — people keep asking me which dermatologist I see!"</p>
+              <div class="reviewer">
+                <img src="https://i.pravatar.cc/60?img=32" alt="Meena R."/>
+                <div>
+                  <strong>Meena Raj</strong>
+                  <span>Regular Client, Mumbai</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"The Glamour Package is worth every single rupee. I went in for a girls' day out with my friends and we all walked out feeling like Bollywood stars. The vibe, the staff, the results — 10/10 would recommend!"</p>
+              <div class="reviewer">
+                <img src="https://i.pravatar.cc/60?img=25" alt="Anjali K."/>
+                <div>
+                  <strong>Anjali Kapoor</strong>
+                  <span>Lifestyle Blogger, Pune</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"My mehendi was done for my sister's wedding and it was breathtaking. The patterns were so intricate and the henna color came out a deep beautiful maroon. Everyone at the wedding was asking for the artist's number!"</p>
+              <div class="reviewer">
+                <img src="https://i.pravatar.cc/60?img=12" alt="Sunita V."/>
+                <div>
+                  <strong>Sunita Verma</strong>
+                  <span>Teacher, Jaipur</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="carousel-indicators review-indicators">
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ APPOINTMENT ═══════════ -->
+  <section id="appointment" class="section-pad bg-blush">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Reserve Your Spot</p>
+        <h2 class="section-title">Book an <em>Appointment</em></h2>
+        <p class="section-sub">Fill in your details and we'll confirm your slot within 2 hours.</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+          <div class="booking-card">
+            <form id="appointmentForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fas fa-user"></i>
+                    <input type="text" class="form-control custom-input" id="name" placeholder="Your Name" required/>
+                  </div>
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone Number <span class="text-danger">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" class="form-control custom-input" id="phone" placeholder="10-digit Mobile" required pattern="[6-9]\d{9}"/>
+                  </div>
+                  <div class="invalid-feedback">Enter a valid 10-digit phone number.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email Address <span class="text-danger">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" class="form-control custom-input" id="email" placeholder="you@example.com" required/>
+                  </div>
+                  <div class="invalid-feedback">Enter a valid email address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Service <span class="text-danger">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fas fa-spa"></i>
+                    <select class="form-control custom-input" id="service" required>
+                      <option value="">Select a Service</option>
+                      <option>Bridal Makeup</option>
+                      <option>Hair Styling</option>
+                      <option>Facial Treatment</option>
+                      <option>Manicure &amp; Pedicure</option>
+                      <option>Hair Coloring</option>
+                      <option>Skin Care</option>
+                      <option>Waxing</option>
+                      <option>Mehendi Design</option>
+                    </select>
+                  </div>
+                  <div class="invalid-feedback">Please select a service.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Preferred Date <span class="text-danger">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fas fa-calendar"></i>
+                    <input type="date" class="form-control custom-input" id="apptDate" required/>
+                  </div>
+                  <div class="invalid-feedback">Please choose a date.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Preferred Time <span class="text-danger">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fas fa-clock"></i>
+                    <select class="form-control custom-input" id="apptTime" required>
+                      <option value="">Select Time Slot</option>
+                      <option>10:00 AM – 11:00 AM</option>
+                      <option>11:00 AM – 12:00 PM</option>
+                      <option>12:00 PM – 01:00 PM</option>
+                      <option>02:00 PM – 03:00 PM</option>
+                      <option>03:00 PM – 04:00 PM</option>
+                      <option>04:00 PM – 05:00 PM</option>
+                      <option>05:00 PM – 06:00 PM</option>
+                    </select>
+                  </div>
+                  <div class="invalid-feedback">Please choose a time slot.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message (Optional)</label>
+                  <div class="input-wrap textarea-wrap">
+                    <i class="fas fa-comment-dots"></i>
+                    <textarea class="form-control custom-input" id="message" rows="4" placeholder="Any special requests or notes…"></textarea>
+                  </div>
+                </div>
+                <div class="col-12 text-center mt-2">
+                  <button type="submit" class="btn btn-primary-custom px-5">
+                    <i class="fas fa-calendar-check me-2"></i>Confirm Appointment
+                  </button>
+                </div>
+              </div>
+            </form>
+            <!-- Success Message -->
+            <div class="booking-success d-none" id="bookingSuccess">
+              <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+              <h4>Appointment Confirmed!</h4>
+              <p>Thank you! We've received your booking request and will call you within 2 hours to confirm your slot.</p>
+              <button class="btn btn-outline-custom mt-2" id="bookAnother">Book Another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Visit <em>Us Today</em></h2>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info-card h-100">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Address</strong>
+                <p>42, Rose Garden Complex, Near City Mall<br/>Connaught Place, New Delhi – 110001</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+911234567890">+91 12345 67890</a><br/><a href="tel:+919876543210">+91 98765 43210</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <p><a href="mailto:hello@madhuri beauty.in">hello@madhuribeauty.in</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Working Hours</strong>
+                <p>Mon – Sat: 9:00 AM – 8:00 PM<br/>Sunday: 10:00 AM – 6:00 PM</p>
+              </div>
+            </div>
+            <div class="social-links mt-4">
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+          <div class="map-wrap h-100">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.9139961048457!2d77.21910631508364!3d28.63279328241714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b741d057%3A0x6b0e10ef0c5ac3c!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+              width="100%" height="100%" style="border:0; min-height:380px; border-radius:20px;" allowfullscreen="" loading="lazy" title="Salon Location">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <a class="footer-brand d-flex align-items-center gap-2 mb-3" href="#home">
+              <span class="brand-icon"><i class="fas fa-spa"></i></span>
+              <span class="brand-text">Madhuri<span class="brand-accent"> Beauty</span></span>
+            </a>
+            <p class="footer-about">Crafting beauty stories since 2012. Where every client is treated like royalty and every look is a work of art.</p>
+            <div class="social-links mt-3">
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-6">
+            <h6 class="footer-heading">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-6">
+            <h6 class="footer-heading">Services</h6>
+            <ul class="footer-links">
+              <li><a href="#appointment">Bridal Makeup</a></li>
+              <li><a href="#appointment">Hair Styling</a></li>
+              <li><a href="#appointment">Facials</a></li>
+              <li><a href="#appointment">Mehendi</a></li>
+              <li><a href="#appointment">Nail Art</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h6 class="footer-heading">Newsletter</h6>
+            <p class="footer-about">Get beauty tips, offers &amp; updates right in your inbox.</p>
+            <div class="newsletter-wrap">
+              <input type="email" placeholder="Your email address" class="newsletter-input" id="nlEmail"/>
+              <button class="newsletter-btn" id="nlBtn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+            <p class="nl-success d-none" id="nlSuccess">✦ You're subscribed! Thank you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <p class="mb-0">© 2025 <strong>Madhuri Beauty Parlour</strong>. All Rights Reserved.</p>
+        <p class="mb-0">Made with <i class="fas fa-heart text-danger"></i> &amp; passion for beauty</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
